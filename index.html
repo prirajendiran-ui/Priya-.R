@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!doctype html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8" />
+
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>Food Hotel — Digital Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <meta name="description" content="Digital portfolio for Food Hotel — menu, orders, contact" />
+
+</head>
+
+<body>
+
+  <header class="site-header">
+
+    <div class="brand">
+
+      <img src="assets/logo-placeholder.png" alt="Food Hotel logo" class="logo">
+
+      <h1>Food Hotel</h1>
+
+    </div>
+
+    <nav class="nav">
+
+      <a href="#about">About</a>
+
+      <a href="#menu">Menu</a>
+
+      <a href="#order">Order</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+  </header>
+
+  <section id="hero" class="hero">
+
+    <div class="hero-inner">
+
+      <h2>Welcome to Food Hotel</h2>
+
+      <p>A responsive digital portfolio showing menu, ordering & contact features.</p>
+
+      <a class="btn" href="#menu">View Menu</a>
+
+      <a class="btn ghost" href="#order">Place Order</a>
+
+    </div>
+
+    <div class="hero-image">
+
+      <img src="assets/food-hero.jpg" alt="Delicious food">
+
+    </div>
+
+  </section>
+
+  <section id="about" class="panel">
+
+    <h3>Project Overview</h3>
+
+    <p>
+
+      A responsive website for a Food Hotel. Provides menu details, simple order system
+
+      and contact info to enhance customer engagement.
+
+    </p>
+
+    <ul class="features">
+
+      <li>Online food menu with images & prices</li>
+
+      <li>Contact & booking form</li>
+
+      <li>WhatsApp quick contact</li>
+
+    </ul>
+
+  </section>
+
+  <section id="menu" class="panel cards">
+
+    <h3>Menu</h3>
+
+    <div class="card-grid" id="menuGrid">
+
+      <!-- JS will populate sample menu cards -->
+
+    </div>
+
+  </section>
+
+  <section id="order" class="panel order-panel">
+
+    <h3>Place an Order</h3>
+
+    <form id="orderForm" class="form">
+
+      <div class="row">
+
+        <label>
+
+          Name
+
+          <input type="text" name="name" required>
+
+        </label>
+
+        <label>
+
+          Phone
+
+          <input type="tel" name="phone" required>
+
+        </label>
+
+      </div>
+
+      <label>
+
+        Select Item
+
+        <select name="item" id="itemSelect" required></select>
+
+      </label>
+
+      <label>
+
+        Quantity
+
+        <input type="number" name="qty" min="1" value="1" required>
+
+      </label>
+
+      <label>
+
+        Notes (optional)
+
+        <textarea name="notes" rows="3"></textarea>
+
+      </label>
+
+      <div class="row">
+
+        <button type="submit" class="btn">Submit Order</button>
+
+        <button id="clearBtn" type="button" class="btn ghost">Clear</button>
+
+      </div>
+
+      <p class="form-note">This demo uses a mailto fallback — replace with real backend for production.</p>
+
+    </form>
+
+  </section>
+
+  <section id="contact" class="panel contact-panel">
+
+    <h3>Contact</h3>
+
+    <p>For bookings and quick questions use WhatsApp or the contact form below.</p>
+
+    <form id="contactForm" class="form small">
+
+      <label>
+
+        Name
+
+        <input name="cname" required>
+
+      </label>
+
+      <label>
+
+        Email
+
+        <input name="cemail" type="email" required>
+
+      </label>
+
+      <label>
+
+        Message
+
+        <textarea name="cmessage" rows="4" required></textarea>
+
+      </label>
+
+      <button type="submit" class="btn">Send Message</button>
+
+    </form>
+
+    <div class="contact-info">
+
+      <p><strong>WhatsApp:</strong> <a href="https://wa.me/91" 6381646388 target="_blank" rel="noopener">+91 6381646388</a></p>
+
+      <p><strong>College / Project:</strong> Shanmuga Industries Arts and Science College — Digital Portfolio Project.</p>
+
+    </div>
+
+  </section>
+
+  <footer class="site-footer">
+
+    <p>© Food Hotel — Digital Portfolio. Project by R. priya (NMID & reg details in PPT).</p>
+
+    <p><a href="#" id="viewPPT">Open Project PPT</a></p>
+
+  </footer>
+
+  <!-- WhatsApp floating button -->
+
+  <a class="whatsapp-fab" href="https://wa.me/916381646388" target="_blank" rel="noopener" aria-label="WhatsApp">
+
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+
+      <path fill="currentColor" d="M20.5 3.5A11.9 11.9 0 0012 .5 11.94 11.94 0 001.5 12c0 2.1.55 4.09 1.59 5.86L.5 23.5l5.9-1.54A11.94 11.94 0 0012 24.5c6.6 0 12-5.4 12-12 0-3.2-1.25-6.16-3.5-8.5zM12 22.5c-1.7 0-3.35-.44-4.8-1.28l-.34-.2-3.5.93.94-3.42-.21-.34A9.5 9.5 0 012.5 12 9.5 9.5 0 0112 2.5 9.5 9.5 0 0121.5 12 9.5 9.5 0 0112 22.5z"/>
+
+    </svg>
+
+  </a>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>:root{
+
+  --bg:#07070a;
+
+  --panel:#0f1720;
+
+  --muted:#9aa4b2;
+
+  --accent:#0ea5b7; /* teal-ish */
+
+  --glass: rgba(255,255,255,0.03);
+
+  --card:#0b1220;
+
+  --radius:14px;
+
+}
+
+*{box-sizing:border-box}
+
+body{
+
+  margin:0;
+
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+
+  background:linear-gradient(180deg,var(--bg), #051524 80%);
+
+  color:#e6eef6;
+
+  -webkit-font-smoothing:antialiased;
+
+  -moz-osx-font-smoothing:grayscale;
+
+  line-height:1.45;
+
+}
+
+.site-header{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  gap:1rem;
+
+  padding:18px 28px;
+
+  background:linear-gradient(90deg, rgba(255,255,255,0.02), transparent);
+
+  position:sticky;
+
+  top:0;
+
+  z-index:20;
+
+  backdrop-filter: blur(4px);
+
+  border-bottom:1px solid rgba(255,255,255,0.03);
+
+}
+
+.brand{display:flex;align-items:center;gap:.8rem}
+
+.logo{width:48px;height:48px;object-fit:cover;border-radius:8px}
+
+.site-header h1{font-size:1.1rem;margin:0;color:#fff;letter-spacing:.6px}
+
+.nav a{color:var(--muted);text-decoration:none;margin-left:16px}
+
+.nav a:hover{color:var(--accent)}
+
+.hero{
+
+  display:grid;
+
+  grid-template-columns:1fr 420px;
+
+  gap:28px;
+
+  align-items:center;
+
+  padding:48px 28px;
+
+  min-height:320px;
+
+}
+
+.hero-inner h2{font-size:2rem;margin:0 0 10px}
+
+.hero-inner p{color:var(--muted);margin:0 0 14px}
+
+.btn{
+
+  display:inline-block;
+
+  padding:10px 16px;
+
+  border-radius:12px;
+
+  background:linear-gradient(90deg,var(--accent), #2dd4bf);
+
+  color:#041017;
+
+  border:none;
+
+  text-decoration:none;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  margin-right:10px;
+
+}
+
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(255,255,255,0.04)}
+
+.panel{background:var(--panel); margin:24px 28px; padding:20px;border-radius:16px; box-shadow: 0 6px 20px rgba(4,8,12,0.6)}
+
+.cards h3, .panel h3{margin-top:0}
+
+.card-grid{
+
+  display:grid;
+
+  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+
+  gap:16px;
+
+  margin-top:16px;
+
+}
+
+.card{
+
+  background:var(--card);
+
+  padding:12px;border-radius:12px;
+
+  display:flex;gap:12px;align-items:center;
+
+  border:1px solid rgba(255,255,255,0.03);
+
+}
+
+.card img{width:76px;height:56px;object-fit:cover;border-radius:8px}
+
+.card h4{margin:0;font-size:1rem}
+
+.card p{margin:0;color:var(--muted);font-size:.9rem}
+
+.form label{display:block;margin:8px 0}
+
+.form input,.form textarea,.form select{
+
+  width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);
+
+  background:transparent;color:inherit;
+
+}
+
+.row{display:flex;gap:12px}
+
+.row > label{flex:1}
+
+.form-note{color:var(--muted);font-size:.9rem;margin-top:10px}
+
+.whatsapp-fab{
+
+  position:fixed;
+
+  right:18px;
+
+  bottom:18px;
+
+  width:56px;height:56px;border-radius:50%;
+
+  display:flex;align-items:center;justify-content:center;
+
+  background:linear-gradient(180deg,#25D366,#128C7E);
+
+  color:#fff;text-decoration:none;box-shadow:0 8px 30px rgba(2,6,10,0.6);
+
+  z-index:50 border:0;
+
+}
+
+.site-footer{text-align:center;color:var(--muted);padding:18px 0;font-size:.9rem}
+
+@media (max-width:900px){
+
+  .hero{grid-template-columns:1fr; padding:26px}
+
+  .hero-image{display:none}
+
+  .nav{display:none}
+
+  .card-grid{grid-template-columns:1fr 1fr}
+
+}
+
+@media (max-width:520px){
+
+  .card-grid{grid-template-columns:1fr}
+
+  .row{flex-direction:column}
+
+}// Sample menu items (replace with real images & data)
+
+const menuItems = [
+
+  { id: 'm1', name: 'Veg Thali', price: 120, img: 'assets/food1.jpg', desc: 'Seasonal veg with rice & sides' },
+
+  { id: 'm2', name: 'Chicken Biryani', price: 180, img: 'assets/food2.jpg', desc: 'Aromatic biryani with raita' },
+
+  { id: 'm3', name: 'Paneer Butter Masala', price: 140, img: 'assets/food3.jpg', desc: 'Creamy paneer curry' },
+
+  { id: 'm4', name: 'Gulab Jamun (2 pcs)', price: 50, img: 'assets/dessert.jpg', desc: 'Sweet finish' }
+
+];
+
+function el(q){ return document.querySelector(q) }
+
+function elAll(q){ return document.querySelectorAll(q) }
+
+function renderMenu(){
+
+  const grid = el('#menuGrid');
+
+  const select = el('#itemSelect');
+
+  grid.innerHTML = '';
+
+  select.innerHTML = '<option value="">-- choose an item --</option>';
+
+  menuItems.forEach(it => {
+
+    const card = document.createElement('div');
+
+    card.className = 'card';
+
+    card.innerHTML = `
+
+      <img src="${it.img}" alt="${it.name}">
+
+      <div>
+
+        <h4>${it.name}</h4>
+
+        <p>${it.desc}</p>
+
+        <p style="color:var(--accent);font-weight:600;margin-top:6px">₹ ${it.price}</p>
+
+      </div>
+
+    `;
+
+    grid.appendChild(card);
+
+    const opt = document.createElement('option');
+
+    opt.value = it.id;
+
+    opt.textContent = `${it.name} — ₹ ${it.price}`;
+
+    select.appendChild(opt);
+
+  });
+
+}
+
+function findItemById(id){
+
+  return menuItems.find(i=>i.id===id);
+
+}
+
+function setupForms(){
+
+  const orderForm = el('#orderForm');
+
+  orderForm.addEventListener('submit', e=>{
+
+    e.preventDefault();
+
+    const fd = new FormData(orderForm);
+
+    const item = findItemById(fd.get('item'));
+
+    if(!item){ alert('Please select an item.'); return; }
+
+    const name = fd.get('name');
+
+    const phone = fd.get('phone');
+
+    const qty = Number(fd.get('qty') || 1);
+
+    const notes = fd.get('notes') || '';
+
+    const subject = encodeURIComponent(`New Order — ${item.name}`);
+
+    const body = encodeURIComponent(
+
+      `Order details:\n\nName: ${name}\nPhone: ${phone}\nItem: ${item.name}\nPrice: ₹${item.price}\nQty: ${qty}\nNotes: ${notes}\n\nTotal: ₹${item.price * qty}`
+
+    );
+
+    // mailto fallback — replace with API (fetch) to send to server
+
+    window.location.href = `mailto:orders@example.com?subject=${subject}&body=${body}`;
+
+  });
+
+  document.getElementById('clearBtn').addEventListener('click', ()=> orderForm.reset());
+
+  const contactForm = el('#contactForm');
+
+  contactForm.addEventListener('submit', e=>{
+
+    e.preventDefault();
+
+    const fd = new FormData(contactForm);
+
+    const name = fd.get('cname');
+
+    const email = fd.get('cemail');
+
+    const message = fd.get('cmessage');
+
+    const subject = encodeURIComponent(`Contact from ${name}`);
+
+    const body = encodeURIComponent(`From: ${name}\nEmail: ${email}\n\n${message}`);
+
+    window.location.href = `mailto:info@example.com?subject=${subject}&body=${body}`;
+
+  });
+
+}
+
+// try to open the uploaded PPT when "Open Project PPT" clicked (if file placed near website)
+
+document.addEventListener('click', (e)=>{
+
+  if(e.target && e.target.id === 'viewPPT'){
+
+    e.preventDefault();
+
+    // If PPT is hosted, link here; otherwise instruct user to open local file.
+
+    alert('Open the project PPT from your presentation folder (food hotel-1.pptx). If you host the site, add a link to the hosted PPT or attach it to your GitHub repo.');
+
+  }
+
+});
+
+renderMenu();
+
+setupForms();
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
